@@ -1,0 +1,33 @@
+
+/* =========================================================
+   PRACTICE LIBRARY
+   01 Hero | 02 Stats | 03 Search | 04 Filters | 05 Exercises
+========================================================= */
+.practice-hero {padding:70px 0;background:linear-gradient(120deg,#eef6ff,#f5f3ff);overflow:hidden}
+.practice-hero__inner {display:grid;grid-template-columns:1.1fr .9fr;gap:45px;align-items:center}
+.practice-hero h1 {font-size:clamp(34px,4.5vw,54px);line-height:1.13;letter-spacing:-.04em;margin:0 0 18px}
+.practice-hero p {max-width:590px;color:#526078;font-size:17px;line-height:1.8;margin-bottom:25px}
+.practice-hero__visual {display:grid;place-items:center;min-height:230px}
+.terminal-card {width:min(100%,430px);background:#14213a;border-radius:17px;color:#e2e8f0;overflow:hidden;box-shadow:0 24px 60px #1e3a8a30;transform:rotate(-2deg)}
+.terminal-card__top {display:flex;align-items:center;gap:7px;padding:14px 18px;background:#1e2c47}.terminal-card__top span {margin-left:9px;color:#9aabc5;font-size:12px}
+.terminal-card pre {padding:24px 25px;font:14px/2 Consolas,monospace;white-space:pre-wrap}.code-purple {color:#c4b5fd}.code-green {color:#86efac}
+.terminal-card__foot {display:flex;justify-content:space-between;padding:12px 18px;border-top:1px solid #334155;color:#86efac;font-size:11px}.terminal-card__foot span {color:#94a3b8}
+.exercise-section {padding-top:60px}.exercise-list {display:grid;gap:13px}
+.exercise-card {display:grid;grid-template-columns:54px minmax(0,1fr);gap:17px;padding:20px;background:#fff;border:1px solid var(--ec-line);border-radius:14px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.exercise-card:hover {transform:translateY(-2px);border-color:#bfdbfe;box-shadow:0 10px 25px #0f172a0a}
+.exercise-card__number {width:42px;height:42px;display:grid;place-items:center;border-radius:12px;background:#eff6ff;color:#2563eb;font-size:14px;font-weight:800}
+.exercise-card__title {display:flex;align-items:center;gap:12px;flex-wrap:wrap}.exercise-card h3 {font-size:17px;margin:0}.exercise-card h3 a {color:var(--ec-ink)}.exercise-card h3 a:hover {color:var(--ec-primary)}
+.exercise-card__main>p {margin:8px 0 12px;color:var(--ec-muted);font-size:13px;line-height:1.6}
+.difficulty {display:inline-flex;align-items:center;padding:4px 9px;border-radius:20px;font-size:11px;font-weight:800}.difficulty--easy {background:#dcfce7;color:#15803d}.difficulty--medium {background:#fef3c7;color:#a16207}.difficulty--hard {background:#fee2e2;color:#b91c1c}
+.exercise-tags {display:flex;gap:7px;flex-wrap:wrap}.exercise-tags span {padding:5px 9px;border-radius:6px;background:#f1f5f9;color:#64748b;font-size:11px}
+.exercise-card__bottom {display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:15px;padding-top:12px;border-top:1px solid #eef2f7;color:#64748b;font-size:11px}
+.exercise-card__bottom a {margin-left:auto;color:var(--ec-primary);font-size:12px;font-weight:800}.exercise-card__bottom a:hover {text-decoration:underline}
+.filter-tip {margin-top:18px;background:#eff6ff;color:#526078}.filter-tip strong {display:block;color:#1d4ed8;margin-bottom:5px}.filter-tip p {margin:0}
+@media (max-width:900px) {.practice-hero__inner {gap:20px}.exercise-layout {grid-template-columns:220px minmax(0,1fr)}}
+@media (max-width:700px) {.practice-hero {padding:50px 0}.practice-hero__inner {grid-template-columns:1fr}.practice-hero__visual {display:none}.exercise-layout {grid-template-columns:1fr}.exercise-card {grid-template-columns:42px minmax(0,1fr);gap:12px;padding:15px}.exercise-card__bottom {gap:10px}.exercise-card__bottom a {margin-left:0;width:100%}}
+
+/* Small layout hooks */
+.exercise-results {min-width:0}.exercise-toolbar {display:flex;align-items:center;gap:14px;margin:28px 0 18px}
+.practice-stats {background:#fff;border-bottom:1px solid var(--ec-line)}
+.practice-stats__grid {display:grid;grid-template-columns:repeat(4,1fr);padding:25px 0}
+@media (max-width:700px) {.practice-stats__grid {grid-template-columns:repeat(2,1fr);row-gap:18px}.practice-stats__grid>div:nth-child(2) {border:0}}

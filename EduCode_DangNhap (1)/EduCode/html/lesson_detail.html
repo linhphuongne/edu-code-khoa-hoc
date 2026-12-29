@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bài học lập trình chi tiết tại EduCode.">
+  <title>Bài học | EduCode</title>
+  <link rel="stylesheet" href="../css/common.css">
+  <link rel="stylesheet" href="../css/learning.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><span class="brand-icon">E</span><span>EduCode</span></a>
+    <nav class="main-nav" aria-label="Điều hướng chính">
+      <a class="nav-link" href="index.html">Trang chủ</a>
+      <a class="nav-link active" href="courses.html">Khóa học</a>
+      <a class="nav-link" href="practice.html">Bài tập</a>
+    </nav>
+    <a class="btn btn-primary header-cta" href="practice.html">Luyện tập</a>
+  </div>
+</header>
+
+<main class="learning-page">
+  <div class="container">
+    <nav class="breadcrumb">
+      <a href="index.html">Trang chủ</a><span>/</span>
+      <a href="courses.html">Khóa học</a><span>/</span>
+      <a id="lesson-course-link" href="course_detail.html">Khóa học</a><span>/</span>
+      <span id="lesson-crumb">Bài học</span>
+    </nav>
+    <div id="lesson-preview-banner" class="lesson-preview-banner" hidden></div>
+    <section class="lesson-heading">
+      <span class="eyebrow" id="lesson-position"></span>
+      <h1 id="lesson-title">Đang tải bài học...</h1>
+      <p id="lesson-summary"></p>
+      <div class="learning-meta" id="lesson-meta"></div>
+    </section>
+    <div class="lesson-layout">
+      <article class="lesson-article">
+        <section class="lesson-block">
+          <h2>1. Nội dung lý thuyết</h2>
+          <div id="lesson-theory" class="lesson-rich"></div>
+          <div class="lesson-visual">
+            <img id="lesson-visual-image" src="../assets/images/lesson_python.svg" alt="Sơ đồ minh họa kiến thức bài học">
+          </div>
+          <div class="concept-illustration" id="concept-illustration">
+            <div class="concept-node">Dữ liệu đầu vào</div><span>→</span>
+            <div class="concept-node">Xử lý</div><span>→</span>
+            <div class="concept-node">Kết quả</div>
+          </div>
+        </section>
+        <section class="lesson-block">
+          <h2>2. Ví dụ minh họa</h2>
+          <p>Quan sát đoạn mã dưới đây. Hãy chú ý vai trò của từng câu lệnh và thử thay đổi dữ liệu đầu vào.</p>
+          <div class="lesson-code">
+            <div class="code-title">
+              <span id="code-language">Ví dụ</span>
+              <button type="button" id="copy-code" class="text-button">Sao chép mã</button>
+            </div>
+            <pre><code id="lesson-code"></code></pre>
+          </div>
+        </section>
+        <section class="lesson-block">
+          <h2>3. Phân tích ví dụ</h2>
+          <div id="lesson-analysis" class="lesson-rich"></div>
+          <div class="lesson-callout">
+            <strong>Ghi nhớ</strong>
+            <p id="lesson-takeaway"></p>
+          </div>
+        </section>
+        <section class="lesson-block">
+          <h2>4. Nhiệm vụ vận dụng</h2>
+          <div id="lesson-practice" class="lesson-rich"></div>
+          <p class="task-hint">Hãy tự viết lời giải trước khi xem lại ví dụ. Thử ít nhất một trường hợp biên để kiểm tra cách xử lý.</p>
+        </section>
+        <section class="lesson-block">
+          <h2>Thẻ kiến thức</h2>
+          <div id="lesson-tags" class="tag-list"></div>
+        </section>
+        <div class="lesson-navigation">
+          <a id="previous-lesson" class="btn btn-outline" href="#">← Bài trước</a>
+          <a id="back-course" class="btn btn-primary" href="course_detail.html">Mục lục khóa học</a>
+          <a id="next-lesson" class="btn btn-outline" href="#">Bài tiếp →</a>
+        </div>
+      </article>
+      <aside class="lesson-sidebar">
+        <div class="sidebar-card">
+          <span class="eyebrow">ĐANG HỌC</span>
+          <h3 id="sidebar-course-title"></h3>
+          <div id="lesson-outline" class="lesson-outline"></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>EduCode – Học lập trình qua lý thuyết, ví dụ và thực hành.</p>
+  </div>
+</footer>
+
+<script src="../js/course_data.js"></script>
+<script src="../js/learning.js"></script>
+<script src="../js/auth_cart.js"></script>
+</body>
+</html>
