@@ -1,0 +1,720 @@
+
+/* =====================================================
+   EDUCODE - HOME PAGE
+   File: home.css
+===================================================== */
+
+
+/* =====================================================
+   1. HERO BANNER
+===================================================== */
+
+.hero {
+    position: relative;
+    overflow: hidden;
+
+    padding: 90px 0 85px;
+
+    background:
+        radial-gradient(
+            circle at 85% 20%,
+            rgba(96, 165, 250, 0.25),
+            transparent 35%
+        ),
+        linear-gradient(
+            120deg,
+            #0F2B55,
+            #174A91 60%,
+            #2563EB
+        );
+
+    color: #FFFFFF;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+
+    width: 350px;
+    height: 350px;
+
+    right: -100px;
+    bottom: -180px;
+
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+
+    box-shadow:
+        0 0 0 35px rgba(255,255,255,0.04),
+        0 0 0 70px rgba(255,255,255,0.03);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.hero-text {
+    max-width: 620px;
+}
+
+.hero-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 8px 15px;
+
+    margin-bottom: 22px;
+
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 30px;
+
+    background: rgba(255,255,255,0.1);
+
+    font-size: 13px;
+    font-weight: 500;
+    color: #DBEAFE;
+}
+
+.hero-title {
+    margin-bottom: 22px;
+
+    font-size: clamp(34px, 4vw, 52px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -1.5px;
+}
+
+.hero-title span {
+    color: #93C5FD;
+}
+
+.hero-description {
+    max-width: 540px;
+
+    margin-bottom: 30px;
+
+    font-size: 16px;
+    line-height: 1.9;
+
+    color: #DBEAFE;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-image {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 520px;
+
+    border-radius: 20px;
+
+    object-fit: cover;
+
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+
+/* =====================================================
+   2. STATISTICS
+===================================================== */
+
+.stats-section {
+    padding: 35px 0;
+    background-color: #FFFFFF;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    padding: 15px;
+
+    border-right: 1px solid var(--border-color);
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--secondary-color);
+    line-height: 1.3;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: var(--text-secondary);
+}
+
+
+/* =====================================================
+   3. INTRODUCTION
+===================================================== */
+
+.intro-section {
+    padding: 85px 0;
+}
+
+.intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 380px;
+
+    object-fit: cover;
+
+    border-radius: var(--radius-xl);
+    box-shadow: var(--shadow-md);
+}
+
+.intro-text h2 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+
+    margin-bottom: 20px;
+}
+
+.intro-text p {
+    margin-bottom: 16px;
+
+    color: var(--text-secondary);
+    line-height: 1.9;
+}
+
+.intro-highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+
+    margin-top: 25px;
+}
+
+
+
+
+
+
+/* =====================================================
+   4. FEATURED COURSES
+===================================================== */
+
+.featured-section {
+    padding: 85px 0;
+    background-color: #F1F5F9;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.course-card {
+    background-color: #FFFFFF;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    transition: var(--transition);
+}
+
+.course-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.course-card-image {
+    position: relative;
+    height: 190px;
+    overflow: hidden;
+}
+
+.course-card-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform 0.4s ease;
+}
+
+.course-card:hover .course-card-image img {
+    transform: scale(1.06);
+}
+
+.course-card-body {
+    padding: 22px;
+}
+
+.course-category {
+    display: inline-block;
+
+    margin-bottom: 12px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    color: var(--primary-color);
+}
+
+.course-card-title {
+    margin-bottom: 10px;
+
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.course-card-description {
+    margin-bottom: 18px;
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: var(--text-secondary);
+}
+
+.course-meta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    padding-top: 15px;
+
+    border-top: 1px solid var(--border-color);
+
+    font-size: 12px;
+    color: var(--text-secondary);
+}
+
+.course-card-footer {
+    margin-top: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.course-price {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+.course-link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.course-link:hover {
+    color: var(--primary-dark);
+}
+
+
+/* =====================================================
+   5. LEARNING ROADMAP
+===================================================== */
+
+.roadmap-section {
+    padding: 85px 0;
+    background-color: #FFFFFF;
+}
+
+.roadmap-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+
+    position: relative;
+}
+
+.roadmap-card {
+    position: relative;
+
+    padding: 28px 22px;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    transition: var(--transition);
+}
+
+.roadmap-card:hover {
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-4px);
+}
+
+.roadmap-number {
+    width: 42px;
+    height: 42px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 20px;
+
+    border-radius: 12px;
+
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.roadmap-card h3 {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.roadmap-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+
+/* =====================================================
+   6. LEARNING FIELDS
+===================================================== */
+
+.fields-section {
+    padding: 85px 0;
+    background-color: #F1F5F9;
+}
+
+.fields-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.field-card {
+    padding: 30px 20px;
+
+    text-align: center;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    transition: var(--transition);
+}
+
+.field-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: var(--shadow-md);
+}
+
+.field-card h3 {
+    margin-bottom: 10px;
+    font-size: 17px;
+}
+
+.field-card p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+
+/* =====================================================
+   7. WHY EDUC0DE
+===================================================== */
+
+.benefits-section {
+    padding: 85px 0;
+    background-color: #FFFFFF;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.benefit-card {
+    padding: 28px;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    transition: var(--transition);
+}
+
+.benefit-card:hover {
+    box-shadow: var(--shadow-md);
+    border-color: #BFDBFE;
+}
+
+.benefit-card h3 {
+    margin-bottom: 12px;
+    font-size: 17px;
+}
+
+.benefit-card p {
+    font-size: 13px;
+    line-height: 1.8;
+    color: var(--text-secondary);
+}
+
+
+/* =====================================================
+   8. EVENTS
+===================================================== */
+
+.home-events-section {
+    padding: 85px 0;
+    background-color: #F1F5F9;
+}
+
+.home-events-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.home-event-card {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+
+    background-color: #FFFFFF;
+
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+
+    overflow: hidden;
+
+    transition: var(--transition);
+}
+
+.home-event-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.home-event-image {
+    height: 100%;
+    min-height: 190px;
+}
+
+.home-event-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.home-event-content {
+    padding: 22px;
+}
+
+.home-event-content h3 {
+    margin: 10px 0;
+
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.home-event-content p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text-secondary);
+}
+
+
+/* =====================================================
+   9. CALL TO ACTION
+===================================================== */
+
+.home-cta {
+    padding: 75px 0;
+
+    background:
+        linear-gradient(
+            120deg,
+            #1E40AF,
+            #2563EB
+        );
+
+    color: #FFFFFF;
+    text-align: center;
+}
+
+.home-cta h2 {
+    margin-bottom: 16px;
+
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.home-cta p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+
+    color: #DBEAFE;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+
+/* =====================================================
+   10. RESPONSIVE
+===================================================== */
+
+@media  (max-width: 992px)  {
+
+    .hero-content {
+        gap: 30px;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .roadmap-grid, .fields-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item:nth-child(2) {
+        border-right: none;
+    }
+
+}
+
+@media  (max-width: 768px)  {
+
+    .hero {
+        padding: 65px 0;
+    }
+
+    .hero-content, .intro-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        margin-top: 20px;
+    }
+
+    .intro-content {
+        gap: 30px;
+    }
+
+    .intro-image img {
+        height: 280px;
+    }
+
+    .home-events-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .home-event-card {
+        grid-template-columns: 140px 1fr;
+    }
+
+}
+
+@media  (max-width: 480px)  {
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+    }
+
+    .course-grid, .roadmap-grid, .fields-grid, .benefits-grid, .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-item {
+        justify-content: flex-start;
+        border-right: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+
+    .intro-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .home-event-card {
+        grid-template-columns: 1fr;
+    }
+
+    .home-event-image {
+        height: 180px;
+    }
+
+    .home-cta h2 {
+        font-size: 24px;
+    }
+
+}
+
+
+/* Page-specific styles consolidated from the retired compatibility patch. */
+.footer-column { min-width:0; }
+.hero-highlights { display:flex; flex-wrap:wrap; gap:14px; }
+.highlight-icon {
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.roadmap-icon {
+  display:inline-flex; align-items:center; justify-content:center;
+}
+.home-cta-content { max-width:760px; margin:auto; text-align:center; }
+.roadmap-level { color:var(--primary-color); font-size:12px; font-weight:700; }
+.event-meta { display:flex; flex-wrap:wrap; gap:12px; color:var(--text-secondary); font-size:13px; }
+.event-status { display:inline-flex; padding:4px 9px; border-radius:20px; font-size:12px; font-weight:700; }
+.event-status-ongoing { color:#15803d; background:#dcfce7; }
+.event-status-upcoming { color:#1d4ed8; background:#dbeafe; }
